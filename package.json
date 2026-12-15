@@ -1,6 +1,6 @@
 {
   "name": "k2ools",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "All the k2ools Kubernetes terminal tools in one install, and a menu to reach them: browse namespaces, deployments, statefulsets and pods, then read logs (unklog), diagnose the network (kdiag) or copy files (file2pod).",
   "keywords": [
     "kubernetes",
