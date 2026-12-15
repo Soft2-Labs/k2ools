@@ -33,13 +33,12 @@ for (const target of targets) {
   if (target.startsWith('darwin') && process.platform !== 'darwin') {
     await $`rcodesign sign --binary-identifier ${exe} ${dir}/${exe}`.quiet();
   }
-  if (target.startsWith('darwin') && process.platform !== 'darwin') await $`rcodesign sign ${dir}/${exe}`.quiet();
   // Without the real undici, connections ignore the kubeconfig's CA and client certificate.
   if (!undiciRewrites.count) throw new Error('no undici import of @kubernetes/client-node was redirected; see realUndici');
   await $`cp LICENSE README.md ${dir}/`;
   for (const tool of TOOLS) {
     const got = await fetchExecutable(tool, target, dir);
-    console.log(got ? `  with ${tool} ${got}` : `  without ${tool}: its latest release has no ${target} executable`);
+    console.log(got ? `  with ${tool} ${got}` : `  without ${tool}: none of its releases has a ${target} executable`);
   }
   const archive = target.startsWith('windows') ? `${name}.zip` : `${name}.tar.gz`;
   if (archive.endsWith('.zip')) await $`cd build/bin && zip -qr ${archive} ${name}`;
