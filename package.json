@@ -45,12 +45,12 @@
   },
   "dependencies": {
     "@kubernetes/client-node": "^2.0.2",
-    "@soft2labs/file2pod": "^0.1.1",
-    "@soft2labs/kdiag": "^0.2.0",
+    "@soft2labs/file2pod": "^0.1.2",
+    "@soft2labs/kdiag": "^0.2.1",
     "ink": "^8.0.0",
     "k2ools-commons": "^0.1.0",
     "react": "^19.3.1",
-    "unklog": "^0.10.0"
+    "unklog": "^0.10.1"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
