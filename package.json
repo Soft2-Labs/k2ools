@@ -1,0 +1,55 @@
+{
+  "name": "k2ools",
+  "version": "0.0.0",
+  "description": "All the k2ools Kubernetes terminal tools in one install, and a menu to reach them: browse namespaces, deployments, statefulsets and pods, then read logs (unklog), diagnose the network (kdiag) or copy files (file2pod).",
+  "keywords": [
+    "kubernetes",
+    "k8s",
+    "k2ools",
+    "unklog",
+    "kdiag",
+    "file2pod",
+    "tui",
+    "cli",
+    "ink"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Soft2-Labs/k2ools.git"
+  },
+  "homepage": "https://k2ools.soft2.ai",
+  "bugs": {
+    "url": "https://github.com/Soft2-Labs/k2ools/issues"
+  },
+  "type": "module",
+  "bin": {
+    "k2ools": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@kubernetes/client-node": "^2.0.2",
+    "@soft2labs/kdiag": "^0.2.0",
+    "ink": "^8.0.0",
+    "k2ools-commons": "^0.1.0",
+    "react": "^19.3.1",
+    "unklog": "^0.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}

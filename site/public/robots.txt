@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://k2ools.soft2.ai/sitemap.xml

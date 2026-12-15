@@ -1,0 +1,39 @@
+# .deb and .rpm package definition, used by packaging/build.sh.
+name: k2ools
+arch: ${ARCH}
+platform: linux
+version: ${VERSION}
+section: admin
+priority: optional
+maintainer: Soft2 Labs <dev@soft2.ai>
+vendor: Soft2 Labs
+homepage: https://github.com/Soft2-Labs/k2ools
+license: Apache-2.0
+description: |
+  The k2ools Kubernetes terminal tools, and a menu to reach them.
+  Installs unklog (logs), kdiag (network diagnostics) and file2pod
+  (file copies), and k2ools: browse namespaces, deployments,
+  statefulsets and pods, then open one with a tool.
+  Includes its own Node.js runtime.
+
+# The k2ools repositories carry these packages too (packaging/build.sh fetches them).
+depends:
+  - unklog
+  - kdiag
+  - file2pod
+
+contents:
+  - src: build/k2ools.mjs
+    dst: /usr/lib/k2ools/k2ools.mjs
+  - src: build/node/node # this architecture's Node.js, staged by build.sh
+    dst: /usr/lib/k2ools/node
+    file_info: { mode: 0755 }
+  - src: packaging/k2ools.sh
+    dst: /usr/bin/k2ools
+    file_info: { mode: 0755 }
+  - src: LICENSE
+    dst: /usr/share/licenses/k2ools/LICENSE
+
+rpm:
+  signature:
+    key_file: ${RPM_SIGNING_KEY}
