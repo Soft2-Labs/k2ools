@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/Soft2-Labs/k2ools/compare/v0.1.2...v0.1.3) (2026-12-15)
+
+
+### Bug Fixes
+
+* bundle the tools' releases with macOS executables ([368d39d](https://github.com/Soft2-Labs/k2ools/commit/368d39d7db74ad925e8f61a70b2fa3bca208f1f6))
+
 ## [0.1.2](https://github.com/Soft2-Labs/k2ools/compare/v0.1.1...v0.1.2) (2026-12-15)
 
 
