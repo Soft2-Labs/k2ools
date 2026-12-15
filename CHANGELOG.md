@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.4](https://github.com/Soft2-Labs/k2ools/compare/v0.1.3...v0.1.4) (2026-12-15)
+
+
+### Bug Fixes
+
+* **site:** add a link-preview image ([a86b5d2](https://github.com/Soft2-Labs/k2ools/commit/a86b5d2d83bdfa62e26d8e679b1f346647062760))
+
 ## [0.1.3](https://github.com/Soft2-Labs/k2ools/compare/v0.1.2...v0.1.3) (2026-12-15)
 
 
