@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1](https://github.com/Soft2-Labs/k2ools/compare/v0.1.0...v0.1.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* build and sign the macOS executables on Linux ([7e6e9c9](https://github.com/Soft2-Labs/k2ools/commit/7e6e9c9a755c6054b7e42632ec20588591f30cd2))
+* take each tool from its newest release that has the executable ([4e95ce2](https://github.com/Soft2-Labs/k2ools/commit/4e95ce2bff8e03b9d664657851ed2b826af3cc03))
+
 ## 0.1.0 (2026-12-15)
 
 
