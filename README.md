@@ -45,6 +45,10 @@ With npm (Node.js 22 or later):
 npm install -g k2ools
 ```
 
+This adds the `k2ools`, `unklog` (and `unk`), `kdiag` and `file2pod` commands. If you installed a tool
+with npm on its own before, remove it first (`npm uninstall -g unklog @soft2labs/kdiag @soft2labs/file2pod`):
+npm doesn't replace another package's command.
+
 On Debian and Ubuntu (the repository carries the tools' packages too):
 
 ```sh
@@ -100,7 +104,7 @@ The lists stay live: statuses, ready counts and new pods show up as they change.
 k2ools runs each tool from the first of:
 
 1. the directory of the `k2ools` executable (the release archives and the krew plugin put them there),
-2. k2ools' own npm dependencies (`npm install -g k2ools`),
+2. k2ools' own npm dependencies (`npm install -g k2ools`, which also adds their commands),
 3. the `PATH`: `unklog`, `kdiag`, `file2pod`, or their krew plugins `kubectl-unklog`, …
    (the .deb and .rpm packages install them in `/usr/bin`).
 

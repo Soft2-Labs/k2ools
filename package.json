@@ -24,7 +24,11 @@
   },
   "type": "module",
   "bin": {
-    "k2ools": "dist/cli.js"
+    "k2ools": "dist/cli.js",
+    "unklog": "dist/bin/unklog.js",
+    "unk": "dist/bin/unklog.js",
+    "kdiag": "dist/bin/kdiag.js",
+    "file2pod": "dist/bin/file2pod.js"
   },
   "files": [
     "dist"
@@ -41,11 +45,12 @@
   },
   "dependencies": {
     "@kubernetes/client-node": "^2.0.2",
+    "@soft2labs/file2pod": "^0.1.1",
     "@soft2labs/kdiag": "^0.2.0",
     "ink": "^8.0.0",
     "k2ools-commons": "^0.1.0",
     "react": "^19.3.1",
-    "unklog": "^0.9.0"
+    "unklog": "^0.10.0"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
