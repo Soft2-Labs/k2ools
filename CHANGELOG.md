@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/Soft2-Labs/k2ools/compare/v0.1.1...v0.1.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* install the tools' commands with npm, and depend on their current versions ([8194559](https://github.com/Soft2-Labs/k2ools/commit/81945597ad0549710a31d2d6d1c650622a75bc83))
+
 ## [0.1.1](https://github.com/Soft2-Labs/k2ools/compare/v0.1.0...v0.1.1) (2026-12-15)
 
 
